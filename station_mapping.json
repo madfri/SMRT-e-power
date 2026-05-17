@@ -1,0 +1,3801 @@
+{
+  "TWD": [
+    {
+      "menu": 2,
+      "label": "22kV System - TWD-MWS",
+      "type": "22kV"
+    },
+    {
+      "menu": 3,
+      "label": "22kV System - TWD-MWS",
+      "type": "22kV"
+    },
+    {
+      "menu": 4,
+      "label": "22kV System - TWD-ESS",
+      "type": "22kV"
+    },
+    {
+      "menu": 88,
+      "label": "415Vac System - TWD-MWS",
+      "type": "415V"
+    },
+    {
+      "menu": 89,
+      "label": "415Vac System - TWD-ESS",
+      "type": "415V"
+    }
+  ],
+  "TDI": [
+    {
+      "menu": 5,
+      "label": "22kV System - TDI",
+      "type": "22kV"
+    },
+    {
+      "menu": 3,
+      "label": "TDI-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 4,
+      "label": "TDI-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 457,
+      "label": "TDI-22KV",
+      "type": "22KV"
+    }
+  ],
+  "TLK": [
+    {
+      "menu": 6,
+      "label": "22kV System - TLK",
+      "type": "22kV"
+    },
+    {
+      "menu": 90,
+      "label": "415Vac System - TLK",
+      "type": "415V"
+    },
+    {
+      "menu": 5,
+      "label": "TLK-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 7,
+      "label": "TLK-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 456,
+      "label": "TLK-22KV",
+      "type": "22KV"
+    }
+  ],
+  "TWR": [
+    {
+      "menu": 7,
+      "label": "22kV System - TWR",
+      "type": "22kV"
+    },
+    {
+      "menu": 91,
+      "label": "415Vac System - TWR",
+      "type": "415V"
+    },
+    {
+      "menu": 6,
+      "label": "TWR-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 8,
+      "label": "TWR-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 456,
+      "label": "TWR-22KV",
+      "type": "22KV"
+    }
+  ],
+  "TCR": [
+    {
+      "menu": 8,
+      "label": "22kV System - TCR",
+      "type": "22kV"
+    },
+    {
+      "menu": 92,
+      "label": "415Vac System - TCR",
+      "type": "415V"
+    },
+    {
+      "menu": 7,
+      "label": "TCR-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 9,
+      "label": "TCR-415V",
+      "type": "415V"
+    }
+  ],
+  "GCL": [
+    {
+      "menu": 9,
+      "label": "22kV System - GCL",
+      "type": "22kV"
+    },
+    {
+      "menu": 93,
+      "label": "415Vac System - GCL",
+      "type": "415V"
+    },
+    {
+      "menu": 8,
+      "label": "GCL-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 10,
+      "label": "GCL-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 11,
+      "label": "GCL-22KV",
+      "type": "22KV"
+    }
+  ],
+  "JKN": [
+    {
+      "menu": 10,
+      "label": "22kV System - JKN",
+      "type": "22kV"
+    },
+    {
+      "menu": 94,
+      "label": "415Vac System - JKN",
+      "type": "415V"
+    },
+    {
+      "menu": 9,
+      "label": "JKN-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 12,
+      "label": "JKN-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 95,
+      "label": "JKN-22KV",
+      "type": "22KV"
+    }
+  ],
+  "PNR": [
+    {
+      "menu": 11,
+      "label": "22kV System - PNR",
+      "type": "22kV"
+    },
+    {
+      "menu": 95,
+      "label": "415Vac System - PNR",
+      "type": "415V"
+    },
+    {
+      "menu": 96,
+      "label": "PNR-22KV",
+      "type": "22KV"
+    }
+  ],
+  "BNL": [
+    {
+      "menu": 11,
+      "label": "22kV System - PNR",
+      "type": "22kV"
+    },
+    {
+      "menu": 12,
+      "label": "22kV System - BNL",
+      "type": "22kV"
+    },
+    {
+      "menu": 96,
+      "label": "415Vac System - BNL",
+      "type": "415V"
+    },
+    {
+      "menu": 97,
+      "label": "415Vac System - BNL",
+      "type": "415V"
+    },
+    {
+      "menu": 303,
+      "label": "Layout-MRB2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 304,
+      "label": "Layout-MRB1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 305,
+      "label": "Layout-BNL2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 306,
+      "label": "Layout-BNL1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 1,
+      "label": "BNL-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 2,
+      "label": "BNL-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 3,
+      "label": "BNL-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 4,
+      "label": "BNL-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 5,
+      "label": "BNL-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 6,
+      "label": "BNL-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 7,
+      "label": "BNL-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 8,
+      "label": "BNL-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 9,
+      "label": "BNL-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 13,
+      "label": "BNL-415V-A",
+      "type": "415V"
+    },
+    {
+      "menu": 98,
+      "label": "BNL-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 552,
+      "label": "BNL-22KV",
+      "type": "22KV"
+    }
+  ],
+  "LKS": [
+    {
+      "menu": 13,
+      "label": "22kV System - LKS",
+      "type": "22kV"
+    },
+    {
+      "menu": 98,
+      "label": "415Vac System - LKS",
+      "type": "415V"
+    },
+    {
+      "menu": 305,
+      "label": "Layout-BNL2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 306,
+      "label": "Layout-BNL1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 307,
+      "label": "Layout-LKS2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 308,
+      "label": "Layout-LKS1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 12,
+      "label": "LKS-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 17,
+      "label": "LKS-22KV",
+      "type": "22KV"
+    }
+  ],
+  "CNG": [
+    {
+      "menu": 14,
+      "label": "22kV System - CNG",
+      "type": "22kV"
+    },
+    {
+      "menu": 99,
+      "label": "415Vac System - CNG",
+      "type": "415V"
+    },
+    {
+      "menu": 307,
+      "label": "Layout-LKS2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 308,
+      "label": "Layout-LKS1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 309,
+      "label": "Layout-CNG2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 310,
+      "label": "Layout-CNG1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 16,
+      "label": "CNG-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 17,
+      "label": "CNG-22KV",
+      "type": "22KV"
+    }
+  ],
+  "JUR": [
+    {
+      "menu": 15,
+      "label": "22kV System - JUR",
+      "type": "22kV"
+    },
+    {
+      "menu": 100,
+      "label": "415Vac System - JUR1",
+      "type": "415V"
+    },
+    {
+      "menu": 101,
+      "label": "415Vac System - JUR",
+      "type": "415V"
+    },
+    {
+      "menu": 102,
+      "label": "415Vac System - JUR",
+      "type": "415V"
+    },
+    {
+      "menu": 309,
+      "label": "Layout-CNG2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 310,
+      "label": "Layout-CNG1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 311,
+      "label": "Layout-JUR2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 312,
+      "label": "Layout-JUR1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 313,
+      "label": "Layout-JUR1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 16,
+      "label": "JUR-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 17,
+      "label": "JUR-22KV",
+      "type": "22KV"
+    }
+  ],
+  "BBT": [
+    {
+      "menu": 17,
+      "label": "22kV System - BBT",
+      "type": "22kV"
+    },
+    {
+      "menu": 102,
+      "label": "415Vac System - JUR",
+      "type": "415V"
+    },
+    {
+      "menu": 103,
+      "label": "415Vac System - BBT",
+      "type": "415V"
+    },
+    {
+      "menu": 104,
+      "label": "415Vac System - BBT",
+      "type": "415V"
+    },
+    {
+      "menu": 255,
+      "label": "Layout-BBT1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 256,
+      "label": "Layout-BBT1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 257,
+      "label": "Layout-BBT2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 258,
+      "label": "Layout-BBT1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 259,
+      "label": "Layout-BBT1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 14,
+      "label": "BBT-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 15,
+      "label": "BBT-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 18,
+      "label": "BBT-415V-A",
+      "type": "415V"
+    },
+    {
+      "menu": 105,
+      "label": "BBT-22KV",
+      "type": "22KV"
+    }
+  ],
+  "BGB": [
+    {
+      "menu": 18,
+      "label": "22kV System - BGB",
+      "type": "22kV"
+    },
+    {
+      "menu": 105,
+      "label": "415Vac System - BGB",
+      "type": "415V"
+    },
+    {
+      "menu": 106,
+      "label": "415Vac System - BGB",
+      "type": "415V"
+    },
+    {
+      "menu": 257,
+      "label": "Layout-BBT2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 258,
+      "label": "Layout-BBT1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 259,
+      "label": "Layout-BBT1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 107,
+      "label": "BGB-22KV",
+      "type": "22KV"
+    }
+  ],
+  "JPO": [
+    {
+      "menu": 19,
+      "label": "22kV System - JPO",
+      "type": "22kV"
+    },
+    {
+      "menu": 107,
+      "label": "415Vac System - JPO",
+      "type": "415V"
+    },
+    {
+      "menu": 258,
+      "label": "Layout-BBT1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 259,
+      "label": "Layout-BBT1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 260,
+      "label": "Layout-JPO",
+      "type": "Layout"
+    },
+    {
+      "menu": 20,
+      "label": "JPO-415V",
+      "type": "415V"
+    }
+  ],
+  "CCK": [
+    {
+      "menu": 20,
+      "label": "22kV System - CCK",
+      "type": "22kV"
+    },
+    {
+      "menu": 21,
+      "label": "22kV System - CCK",
+      "type": "22kV"
+    },
+    {
+      "menu": 22,
+      "label": "22kV System - CCK",
+      "type": "22kV"
+    },
+    {
+      "menu": 107,
+      "label": "415Vac System - JPO",
+      "type": "415V"
+    },
+    {
+      "menu": 108,
+      "label": "415Vac System - CCK",
+      "type": "415V"
+    },
+    {
+      "menu": 109,
+      "label": "415Vac System - CCK",
+      "type": "415V"
+    },
+    {
+      "menu": 110,
+      "label": "415Vac System - CCK",
+      "type": "415V"
+    },
+    {
+      "menu": 111,
+      "label": "415Vac System - CCK",
+      "type": "415V"
+    },
+    {
+      "menu": 258,
+      "label": "Layout-BBT1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 259,
+      "label": "Layout-BBT1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 260,
+      "label": "Layout-JPO",
+      "type": "Layout"
+    },
+    {
+      "menu": 261,
+      "label": "Layout-CCK",
+      "type": "Layout"
+    },
+    {
+      "menu": 19,
+      "label": "CCK-415V-B",
+      "type": "415V"
+    },
+    {
+      "menu": 23,
+      "label": "CCK-415V-A",
+      "type": "415V"
+    },
+    {
+      "menu": 24,
+      "label": "CCK-415V-A",
+      "type": "415V"
+    }
+  ],
+  "CKO": [
+    {
+      "menu": 21,
+      "label": "22kV System - CCK",
+      "type": "22kV"
+    },
+    {
+      "menu": 22,
+      "label": "22kV System - CCK",
+      "type": "22kV"
+    },
+    {
+      "menu": 259,
+      "label": "Layout-BBT1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 260,
+      "label": "Layout-JPO",
+      "type": "Layout"
+    },
+    {
+      "menu": 261,
+      "label": "Layout-CCK",
+      "type": "Layout"
+    },
+    {
+      "menu": 262,
+      "label": "Layout-CKO",
+      "type": "Layout"
+    },
+    {
+      "menu": 110,
+      "label": "CKO-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 111,
+      "label": "CKO-415V",
+      "type": "415V"
+    }
+  ],
+  "YWT": [
+    {
+      "menu": 23,
+      "label": "22kV System - YWT",
+      "type": "22kV"
+    },
+    {
+      "menu": 110,
+      "label": "415Vac System - CCK",
+      "type": "415V"
+    },
+    {
+      "menu": 111,
+      "label": "415Vac System - CCK",
+      "type": "415V"
+    },
+    {
+      "menu": 112,
+      "label": "415Vac System - YWT",
+      "type": "415V"
+    },
+    {
+      "menu": 260,
+      "label": "Layout-JPO",
+      "type": "Layout"
+    },
+    {
+      "menu": 261,
+      "label": "Layout-CCK",
+      "type": "Layout"
+    },
+    {
+      "menu": 262,
+      "label": "Layout-CKO",
+      "type": "Layout"
+    },
+    {
+      "menu": 263,
+      "label": "Layout-YWT",
+      "type": "Layout"
+    },
+    {
+      "menu": 113,
+      "label": "YWT-22KV",
+      "type": "22KV"
+    }
+  ],
+  "KDO": [
+    {
+      "menu": 24,
+      "label": "22kV System - KDO",
+      "type": "22kV"
+    },
+    {
+      "menu": 113,
+      "label": "415Vac System - KDO",
+      "type": "415V"
+    },
+    {
+      "menu": 261,
+      "label": "Layout-CCK",
+      "type": "Layout"
+    },
+    {
+      "menu": 262,
+      "label": "Layout-CKO",
+      "type": "Layout"
+    },
+    {
+      "menu": 263,
+      "label": "Layout-YWT",
+      "type": "Layout"
+    },
+    {
+      "menu": 264,
+      "label": "Layout-KDO",
+      "type": "Layout"
+    },
+    {
+      "menu": 25,
+      "label": "KDO-415V",
+      "type": "415V"
+    }
+  ],
+  "KRJ": [
+    {
+      "menu": 25,
+      "label": "22kV System - KRJ",
+      "type": "22kV"
+    },
+    {
+      "menu": 113,
+      "label": "415Vac System - KDO",
+      "type": "415V"
+    },
+    {
+      "menu": 114,
+      "label": "415Vac System - KRJ",
+      "type": "415V"
+    },
+    {
+      "menu": 115,
+      "label": "415Vac System - KRJ",
+      "type": "415V"
+    },
+    {
+      "menu": 262,
+      "label": "Layout-CKO",
+      "type": "Layout"
+    },
+    {
+      "menu": 263,
+      "label": "Layout-YWT",
+      "type": "Layout"
+    },
+    {
+      "menu": 264,
+      "label": "Layout-KDO",
+      "type": "Layout"
+    },
+    {
+      "menu": 265,
+      "label": "Layout-KRJ",
+      "type": "Layout"
+    },
+    {
+      "menu": 24,
+      "label": "KRJ-415V-B",
+      "type": "415V"
+    },
+    {
+      "menu": 26,
+      "label": "KRJ-415V-A",
+      "type": "415V"
+    },
+    {
+      "menu": 27,
+      "label": "KRJ-415V-B",
+      "type": "415V"
+    },
+    {
+      "menu": 116,
+      "label": "KRJ-22KV",
+      "type": "22KV"
+    }
+  ],
+  "MSL": [
+    {
+      "menu": 26,
+      "label": "22kV System - MSL",
+      "type": "22kV"
+    },
+    {
+      "menu": 116,
+      "label": "415Vac System - MSL",
+      "type": "415V"
+    },
+    {
+      "menu": 117,
+      "label": "415Vac System - MSL",
+      "type": "415V"
+    },
+    {
+      "menu": 263,
+      "label": "Layout-YWT",
+      "type": "Layout"
+    },
+    {
+      "menu": 264,
+      "label": "Layout-KDO",
+      "type": "Layout"
+    },
+    {
+      "menu": 265,
+      "label": "Layout-KRJ",
+      "type": "Layout"
+    },
+    {
+      "menu": 266,
+      "label": "Layout-MSL",
+      "type": "Layout"
+    },
+    {
+      "menu": 118,
+      "label": "MSL-22KV",
+      "type": "22KV"
+    }
+  ],
+  "WDL": [
+    {
+      "menu": 27,
+      "label": "22kV System - WDL",
+      "type": "22kV"
+    },
+    {
+      "menu": 118,
+      "label": "415Vac System - WDL",
+      "type": "415V"
+    },
+    {
+      "menu": 119,
+      "label": "415Vac System - WDL",
+      "type": "415V"
+    },
+    {
+      "menu": 264,
+      "label": "Layout-KDO",
+      "type": "Layout"
+    },
+    {
+      "menu": 265,
+      "label": "Layout-KRJ",
+      "type": "Layout"
+    },
+    {
+      "menu": 266,
+      "label": "Layout-MSL",
+      "type": "Layout"
+    },
+    {
+      "menu": 267,
+      "label": "Layout-WDL",
+      "type": "Layout"
+    },
+    {
+      "menu": 26,
+      "label": "WDL-415V-B",
+      "type": "415V"
+    },
+    {
+      "menu": 28,
+      "label": "WDL-415V-B",
+      "type": "415V"
+    },
+    {
+      "menu": 120,
+      "label": "WDL-22KV",
+      "type": "22KV"
+    }
+  ],
+  "ADM": [
+    {
+      "menu": 28,
+      "label": "22kV System - ADM",
+      "type": "22kV"
+    },
+    {
+      "menu": 120,
+      "label": "415Vac System - ADM",
+      "type": "415V"
+    },
+    {
+      "menu": 121,
+      "label": "415Vac System - ADM",
+      "type": "415V"
+    },
+    {
+      "menu": 265,
+      "label": "Layout-KRJ",
+      "type": "Layout"
+    },
+    {
+      "menu": 266,
+      "label": "Layout-MSL",
+      "type": "Layout"
+    },
+    {
+      "menu": 267,
+      "label": "Layout-WDL",
+      "type": "Layout"
+    },
+    {
+      "menu": 268,
+      "label": "Layout-ADM",
+      "type": "Layout"
+    },
+    {
+      "menu": 29,
+      "label": "ADM-415V-A",
+      "type": "415V"
+    },
+    {
+      "menu": 122,
+      "label": "ADM-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 453,
+      "label": "ADM-22KV",
+      "type": "22KV"
+    }
+  ],
+  "SBW": [
+    {
+      "menu": 29,
+      "label": "22kV System - SBW",
+      "type": "22kV"
+    },
+    {
+      "menu": 30,
+      "label": "22kV System - CBR",
+      "type": "22kV"
+    },
+    {
+      "menu": 122,
+      "label": "415Vac System - SBW",
+      "type": "415V"
+    },
+    {
+      "menu": 123,
+      "label": "415Vac System - SBW",
+      "type": "415V"
+    },
+    {
+      "menu": 266,
+      "label": "Layout-MSL",
+      "type": "Layout"
+    },
+    {
+      "menu": 267,
+      "label": "Layout-WDL",
+      "type": "Layout"
+    },
+    {
+      "menu": 268,
+      "label": "Layout-ADM",
+      "type": "Layout"
+    },
+    {
+      "menu": 269,
+      "label": "Layout-SBW",
+      "type": "Layout"
+    },
+    {
+      "menu": 124,
+      "label": "SBW-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 125,
+      "label": "SBW-22KV",
+      "type": "22KV"
+    }
+  ],
+  "CBR": [
+    {
+      "menu": 30,
+      "label": "22kV System - CBR",
+      "type": "22kV"
+    },
+    {
+      "menu": 124,
+      "label": "415Vac System - CBR",
+      "type": "415V"
+    },
+    {
+      "menu": 125,
+      "label": "415Vac System - CBR",
+      "type": "415V"
+    },
+    {
+      "menu": 31,
+      "label": "CBR-415V-B",
+      "type": "415V"
+    },
+    {
+      "menu": 32,
+      "label": "CBR-415V-B",
+      "type": "415V"
+    },
+    {
+      "menu": 126,
+      "label": "CBR-415V-A",
+      "type": "415V"
+    }
+  ],
+  "CPO": [
+    {
+      "menu": 30,
+      "label": "22kV System - CBR",
+      "type": "22kV"
+    },
+    {
+      "menu": 31,
+      "label": "22kV System - CPO",
+      "type": "22kV"
+    },
+    {
+      "menu": 126,
+      "label": "415Vac System - CPO",
+      "type": "415V"
+    },
+    {
+      "menu": 267,
+      "label": "Layout-WDL",
+      "type": "Layout"
+    },
+    {
+      "menu": 268,
+      "label": "Layout-ADM",
+      "type": "Layout"
+    },
+    {
+      "menu": 269,
+      "label": "Layout-SBW",
+      "type": "Layout"
+    },
+    {
+      "menu": 270,
+      "label": "Layout-CPO",
+      "type": "Layout"
+    },
+    {
+      "menu": 32,
+      "label": "CPO-22KV",
+      "type": "22KV"
+    }
+  ],
+  "YIS": [
+    {
+      "menu": 32,
+      "label": "22kV System - YIS",
+      "type": "22kV"
+    },
+    {
+      "menu": 128,
+      "label": "415Vac System - YIS",
+      "type": "415V"
+    },
+    {
+      "menu": 268,
+      "label": "Layout-ADM",
+      "type": "Layout"
+    },
+    {
+      "menu": 269,
+      "label": "Layout-SBW",
+      "type": "Layout"
+    },
+    {
+      "menu": 270,
+      "label": "Layout-CPO",
+      "type": "Layout"
+    },
+    {
+      "menu": 271,
+      "label": "Layout-YIS",
+      "type": "Layout"
+    },
+    {
+      "menu": 1,
+      "label": "YIS-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 31,
+      "label": "YIS-415V",
+      "type": "415V"
+    }
+  ],
+  "YAO": [
+    {
+      "menu": 33,
+      "label": "22kV System - YAO",
+      "type": "22kV"
+    },
+    {
+      "menu": 129,
+      "label": "415Vac System - YAO",
+      "type": "415V"
+    },
+    {
+      "menu": 269,
+      "label": "Layout-SBW",
+      "type": "Layout"
+    },
+    {
+      "menu": 270,
+      "label": "Layout-CPO",
+      "type": "Layout"
+    },
+    {
+      "menu": 271,
+      "label": "Layout-YIS",
+      "type": "Layout"
+    },
+    {
+      "menu": 272,
+      "label": "Layout-YAO",
+      "type": "Layout"
+    },
+    {
+      "menu": 32,
+      "label": "YAO-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 34,
+      "label": "YAO-415V",
+      "type": "415V"
+    }
+  ],
+  "KTB": [
+    {
+      "menu": 34,
+      "label": "22kV System - KTB",
+      "type": "22kV"
+    },
+    {
+      "menu": 129,
+      "label": "415Vac System - YAO",
+      "type": "415V"
+    },
+    {
+      "menu": 130,
+      "label": "415Vac System - KTB",
+      "type": "415V"
+    },
+    {
+      "menu": 270,
+      "label": "Layout-CPO",
+      "type": "Layout"
+    },
+    {
+      "menu": 271,
+      "label": "Layout-YIS",
+      "type": "Layout"
+    },
+    {
+      "menu": 272,
+      "label": "Layout-YAO",
+      "type": "Layout"
+    },
+    {
+      "menu": 273,
+      "label": "Layout-KTB",
+      "type": "Layout"
+    },
+    {
+      "menu": 33,
+      "label": "KTB-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 35,
+      "label": "KTB-415V",
+      "type": "415V"
+    }
+  ],
+  "SSO": [
+    {
+      "menu": 35,
+      "label": "22kV System - SSO",
+      "type": "22kV"
+    },
+    {
+      "menu": 131,
+      "label": "415Vac System - SSO",
+      "type": "415V"
+    },
+    {
+      "menu": 271,
+      "label": "Layout-YIS",
+      "type": "Layout"
+    },
+    {
+      "menu": 272,
+      "label": "Layout-YAO",
+      "type": "Layout"
+    },
+    {
+      "menu": 273,
+      "label": "Layout-KTB",
+      "type": "Layout"
+    },
+    {
+      "menu": 274,
+      "label": "Layout-SSO",
+      "type": "Layout"
+    },
+    {
+      "menu": 36,
+      "label": "SSO-415V",
+      "type": "415V"
+    }
+  ],
+  "LKO": [
+    {
+      "menu": 36,
+      "label": "22kV System - LKO",
+      "type": "22kV"
+    },
+    {
+      "menu": 131,
+      "label": "415Vac System - SSO",
+      "type": "415V"
+    },
+    {
+      "menu": 132,
+      "label": "415Vac System - LKO",
+      "type": "415V"
+    },
+    {
+      "menu": 272,
+      "label": "Layout-YAO",
+      "type": "Layout"
+    },
+    {
+      "menu": 273,
+      "label": "Layout-KTB",
+      "type": "Layout"
+    },
+    {
+      "menu": 274,
+      "label": "Layout-SSO",
+      "type": "Layout"
+    },
+    {
+      "menu": 275,
+      "label": "Layout-LKO",
+      "type": "Layout"
+    }
+  ],
+  "YCK": [
+    {
+      "menu": 37,
+      "label": "22kV System - YCK",
+      "type": "22kV"
+    },
+    {
+      "menu": 132,
+      "label": "415Vac System - LKO",
+      "type": "415V"
+    },
+    {
+      "menu": 133,
+      "label": "415Vac System - YCK",
+      "type": "415V"
+    },
+    {
+      "menu": 273,
+      "label": "Layout-KTB",
+      "type": "Layout"
+    },
+    {
+      "menu": 274,
+      "label": "Layout-SSO",
+      "type": "Layout"
+    },
+    {
+      "menu": 275,
+      "label": "Layout-LKO",
+      "type": "Layout"
+    },
+    {
+      "menu": 276,
+      "label": "Layout-YCK2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 277,
+      "label": "Layout-YCK1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 278,
+      "label": "Layout-YCK1",
+      "type": "Layout1"
+    }
+  ],
+  "AKO": [
+    {
+      "menu": 38,
+      "label": "22kV System - AKO",
+      "type": "22kV"
+    },
+    {
+      "menu": 134,
+      "label": "415Vac System - AKO",
+      "type": "415V"
+    },
+    {
+      "menu": 276,
+      "label": "Layout-YCK2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 277,
+      "label": "Layout-YCK1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 278,
+      "label": "Layout-YCK1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 37,
+      "label": "AKO-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 39,
+      "label": "AKO-415V",
+      "type": "415V"
+    }
+  ],
+  "AMK": [
+    {
+      "menu": 39,
+      "label": "22kV System - AMK",
+      "type": "22kV"
+    },
+    {
+      "menu": 134,
+      "label": "415Vac System - AKO",
+      "type": "415V"
+    },
+    {
+      "menu": 135,
+      "label": "415Vac System - AMK",
+      "type": "415V"
+    },
+    {
+      "menu": 277,
+      "label": "Layout-YCK1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 278,
+      "label": "Layout-YCK1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 279,
+      "label": "Layout-AMK",
+      "type": "Layout"
+    },
+    {
+      "menu": 38,
+      "label": "AMK-415V",
+      "type": "415V"
+    }
+  ],
+  "BDI": [
+    {
+      "menu": 40,
+      "label": "22kV System - BDI",
+      "type": "22kV"
+    },
+    {
+      "menu": 136,
+      "label": "415Vac System - BDI",
+      "type": "415V"
+    },
+    {
+      "menu": 277,
+      "label": "Layout-YCK1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 278,
+      "label": "Layout-YCK1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 279,
+      "label": "Layout-AMK",
+      "type": "Layout"
+    },
+    {
+      "menu": 280,
+      "label": "Layout-BDI",
+      "type": "Layout"
+    },
+    {
+      "menu": 41,
+      "label": "BDI-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 377,
+      "label": "BDI-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 453,
+      "label": "BDI-22KV",
+      "type": "22KV"
+    }
+  ],
+  "BSD": [
+    {
+      "menu": 41,
+      "label": "22kV System - BSD",
+      "type": "22kV"
+    },
+    {
+      "menu": 137,
+      "label": "415Vac System - BSD (Whole)",
+      "type": "415V"
+    },
+    {
+      "menu": 138,
+      "label": "415Vac System - BSD (Sub-C)",
+      "type": "415V"
+    },
+    {
+      "menu": 139,
+      "label": "415Vac System - BSD (Sub-C)",
+      "type": "415V"
+    },
+    {
+      "menu": 140,
+      "label": "415Vac System - BSD (Sub-C)",
+      "type": "415V"
+    },
+    {
+      "menu": 141,
+      "label": "415Vac System - BSD (Admin)",
+      "type": "415V"
+    },
+    {
+      "menu": 278,
+      "label": "Layout-YCK1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 279,
+      "label": "Layout-AMK",
+      "type": "Layout"
+    },
+    {
+      "menu": 280,
+      "label": "Layout-BDI",
+      "type": "Layout"
+    },
+    {
+      "menu": 281,
+      "label": "Layout-BSD2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 282,
+      "label": "Layout-BSD1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 283,
+      "label": "Layout-BSD1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 39,
+      "label": "BSD-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 40,
+      "label": "BSD-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 42,
+      "label": "BSD-22KV",
+      "type": "22KV"
+    }
+  ],
+  "BSH": [
+    {
+      "menu": 42,
+      "label": "22kV System - BSH",
+      "type": "22kV"
+    },
+    {
+      "menu": 142,
+      "label": "415Vac System - BSH",
+      "type": "415V"
+    },
+    {
+      "menu": 282,
+      "label": "Layout-BSD1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 283,
+      "label": "Layout-BSD1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 284,
+      "label": "Layout-BSH",
+      "type": "Layout"
+    },
+    {
+      "menu": 44,
+      "label": "BSH-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 143,
+      "label": "BSH-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 144,
+      "label": "BSH-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 376,
+      "label": "BSH-22KV",
+      "type": "22KV"
+    }
+  ],
+  "BDL": [
+    {
+      "menu": 43,
+      "label": "22kV System - BDL",
+      "type": "22kV"
+    },
+    {
+      "menu": 144,
+      "label": "415Vac System - BDL",
+      "type": "415V"
+    },
+    {
+      "menu": 282,
+      "label": "Layout-BSD1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 283,
+      "label": "Layout-BSD1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 284,
+      "label": "Layout-BSH",
+      "type": "Layout"
+    },
+    {
+      "menu": 285,
+      "label": "Layout-BDL2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 286,
+      "label": "Layout-BDL1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 287,
+      "label": "Layout-BDL1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 202,
+      "label": "BDL-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 203,
+      "label": "BDL-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 204,
+      "label": "BDL-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 205,
+      "label": "BDL-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 206,
+      "label": "BDL-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 207,
+      "label": "BDL-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 375,
+      "label": "BDL-22KV",
+      "type": "22KV"
+    }
+  ],
+  "TAP": [
+    {
+      "menu": 44,
+      "label": "22kV System - TAP",
+      "type": "22kV"
+    },
+    {
+      "menu": 145,
+      "label": "415Vac System - TAP",
+      "type": "415V"
+    },
+    {
+      "menu": 146,
+      "label": "415Vac System - TAP",
+      "type": "415V"
+    },
+    {
+      "menu": 285,
+      "label": "Layout-BDL2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 286,
+      "label": "Layout-BDL1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 287,
+      "label": "Layout-BDL1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 43,
+      "label": "TAP-415V-B",
+      "type": "415V"
+    },
+    {
+      "menu": 147,
+      "label": "TAP-415V-A",
+      "type": "415V"
+    },
+    {
+      "menu": 373,
+      "label": "TAP-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 374,
+      "label": "TAP-22KV",
+      "type": "22KV"
+    }
+  ],
+  "SRO": [
+    {
+      "menu": 45,
+      "label": "22kV System - SRO",
+      "type": "22kV"
+    },
+    {
+      "menu": 147,
+      "label": "415Vac System - SRO",
+      "type": "415V"
+    },
+    {
+      "menu": 286,
+      "label": "Layout-BDL1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 287,
+      "label": "Layout-BDL1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 288,
+      "label": "Layout-SRO",
+      "type": "Layout"
+    },
+    {
+      "menu": 44,
+      "label": "SRO-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 46,
+      "label": "SRO-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 373,
+      "label": "SRO-22KV",
+      "type": "22KV"
+    }
+  ],
+  "NOV": [
+    {
+      "menu": 46,
+      "label": "22kV System - NOV",
+      "type": "22kV"
+    },
+    {
+      "menu": 147,
+      "label": "415Vac System - SRO",
+      "type": "415V"
+    },
+    {
+      "menu": 148,
+      "label": "415Vac System - NOV",
+      "type": "415V"
+    },
+    {
+      "menu": 149,
+      "label": "415Vac System - NOV",
+      "type": "415V"
+    },
+    {
+      "menu": 286,
+      "label": "Layout-BDL1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 287,
+      "label": "Layout-BDL1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 288,
+      "label": "Layout-SRO",
+      "type": "Layout"
+    },
+    {
+      "menu": 289,
+      "label": "Layout-NOV",
+      "type": "Layout"
+    },
+    {
+      "menu": 45,
+      "label": "NOV-415V-B",
+      "type": "415V"
+    },
+    {
+      "menu": 150,
+      "label": "NOV-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 156,
+      "label": "NOV-415V-A",
+      "type": "415V"
+    },
+    {
+      "menu": 372,
+      "label": "NOV-22KV",
+      "type": "22KV"
+    }
+  ],
+  "NEW": [
+    {
+      "menu": 47,
+      "label": "22kV System - NEW",
+      "type": "22kV"
+    },
+    {
+      "menu": 150,
+      "label": "415Vac System - NEW",
+      "type": "415V"
+    },
+    {
+      "menu": 287,
+      "label": "Layout-BDL1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 288,
+      "label": "Layout-SRO",
+      "type": "Layout"
+    },
+    {
+      "menu": 289,
+      "label": "Layout-NOV",
+      "type": "Layout"
+    },
+    {
+      "menu": 290,
+      "label": "Layout-NEW",
+      "type": "Layout"
+    },
+    {
+      "menu": 46,
+      "label": "NEW-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 208,
+      "label": "NEW-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 209,
+      "label": "NEW-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 210,
+      "label": "NEW-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 211,
+      "label": "NEW-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 212,
+      "label": "NEW-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 371,
+      "label": "NEW-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 453,
+      "label": "NEW-22KV",
+      "type": "22KV"
+    }
+  ],
+  "ORC": [
+    {
+      "menu": 48,
+      "label": "22kV System - ORC",
+      "type": "22kV"
+    },
+    {
+      "menu": 151,
+      "label": "415Vac System - ORC",
+      "type": "415V"
+    },
+    {
+      "menu": 152,
+      "label": "415Vac System - ORC",
+      "type": "415V"
+    },
+    {
+      "menu": 288,
+      "label": "Layout-SRO",
+      "type": "Layout"
+    },
+    {
+      "menu": 289,
+      "label": "Layout-NOV",
+      "type": "Layout"
+    },
+    {
+      "menu": 290,
+      "label": "Layout-NEW",
+      "type": "Layout"
+    },
+    {
+      "menu": 291,
+      "label": "Layout-ORC",
+      "type": "Layout"
+    },
+    {
+      "menu": 370,
+      "label": "ORC-22KV",
+      "type": "22KV"
+    }
+  ],
+  "SOM": [
+    {
+      "menu": 49,
+      "label": "22kV System - SOM",
+      "type": "22kV"
+    },
+    {
+      "menu": 153,
+      "label": "415Vac System - SOM",
+      "type": "415V"
+    },
+    {
+      "menu": 289,
+      "label": "Layout-NOV",
+      "type": "Layout"
+    },
+    {
+      "menu": 290,
+      "label": "Layout-NEW",
+      "type": "Layout"
+    },
+    {
+      "menu": 291,
+      "label": "Layout-ORC",
+      "type": "Layout"
+    },
+    {
+      "menu": 292,
+      "label": "Layout-SOM2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 293,
+      "label": "Layout-SOM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 294,
+      "label": "Layout-SOM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 213,
+      "label": "SOM-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 215,
+      "label": "SOM-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 216,
+      "label": "SOM-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 217,
+      "label": "SOM-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 218,
+      "label": "SOM-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 219,
+      "label": "SOM-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 369,
+      "label": "SOM-22KV",
+      "type": "22KV"
+    }
+  ],
+  "DBG": [
+    {
+      "menu": 50,
+      "label": "22kV System - DBG",
+      "type": "22kV"
+    },
+    {
+      "menu": 154,
+      "label": "415Vac System - DBG",
+      "type": "415V"
+    },
+    {
+      "menu": 155,
+      "label": "415Vac System - DBG",
+      "type": "415V"
+    },
+    {
+      "menu": 292,
+      "label": "Layout-SOM2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 293,
+      "label": "Layout-SOM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 294,
+      "label": "Layout-SOM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 156,
+      "label": "DBG-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 368,
+      "label": "DBG-22KV",
+      "type": "22KV"
+    }
+  ],
+  "CTH": [
+    {
+      "menu": 51,
+      "label": "22kV System - CTH (NS)",
+      "type": "22kV"
+    },
+    {
+      "menu": 68,
+      "label": "22kV System - CTH (EW)",
+      "type": "22kV"
+    },
+    {
+      "menu": 156,
+      "label": "415Vac System - CTH",
+      "type": "415V"
+    },
+    {
+      "menu": 294,
+      "label": "Layout-SOM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 295,
+      "label": "Layout-SFI",
+      "type": "Layout"
+    },
+    {
+      "menu": 296,
+      "label": "Layout-MHQ",
+      "type": "Layout"
+    },
+    {
+      "menu": 297,
+      "label": "Layout-CTH2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 298,
+      "label": "Layout-CTH3",
+      "type": "Layout3"
+    },
+    {
+      "menu": 299,
+      "label": "Layout-CTH2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 50,
+      "label": "CTH-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 238,
+      "label": "CTH-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 239,
+      "label": "CTH-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 240,
+      "label": "CTH-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 241,
+      "label": "CTH-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 242,
+      "label": "CTH-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 243,
+      "label": "CTH-415V",
+      "type": "415V"
+    }
+  ],
+  "RFP": [
+    {
+      "menu": 52,
+      "label": "22kV System - RFP (NS)",
+      "type": "22kV"
+    },
+    {
+      "menu": 67,
+      "label": "22kV System - RFP (EW)",
+      "type": "22kV"
+    },
+    {
+      "menu": 158,
+      "label": "415Vac System - MHQ",
+      "type": "415V"
+    },
+    {
+      "menu": 159,
+      "label": "415Vac System - RFP",
+      "type": "415V"
+    },
+    {
+      "menu": 160,
+      "label": "415Vac System - RFP",
+      "type": "415V"
+    },
+    {
+      "menu": 299,
+      "label": "Layout-CTH2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 300,
+      "label": "Layout-RFP3",
+      "type": "Layout3"
+    },
+    {
+      "menu": 301,
+      "label": "Layout-RFP3",
+      "type": "Layout3"
+    },
+    {
+      "menu": 302,
+      "label": "Layout-RFP2",
+      "type": "Layout2"
+    }
+  ],
+  "MRB": [
+    {
+      "menu": 53,
+      "label": "22kV System - MRB",
+      "type": "22kV"
+    },
+    {
+      "menu": 161,
+      "label": "415Vac System - MRB",
+      "type": "415V"
+    },
+    {
+      "menu": 302,
+      "label": "Layout-RFP2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 303,
+      "label": "Layout-MRB2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 304,
+      "label": "Layout-MRB1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 54,
+      "label": "MRB-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 55,
+      "label": "MRB-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 67,
+      "label": "MRB-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 231,
+      "label": "MRB-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 232,
+      "label": "MRB-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 233,
+      "label": "MRB-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 234,
+      "label": "MRB-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 363,
+      "label": "MRB-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 364,
+      "label": "MRB-22KV",
+      "type": "22KV"
+    }
+  ],
+  "MSP": [
+    {
+      "menu": 54,
+      "label": "22kV System - MSP",
+      "type": "22kV"
+    },
+    {
+      "menu": 162,
+      "label": "415Vac System - MSP",
+      "type": "415V"
+    },
+    {
+      "menu": 163,
+      "label": "MSP-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 362,
+      "label": "MSP-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 363,
+      "label": "MSP-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 364,
+      "label": "MSP-22KV",
+      "type": "22KV"
+    }
+  ],
+  "SUO": [
+    {
+      "menu": 55,
+      "label": "22kV System - SUO",
+      "type": "22kV"
+    },
+    {
+      "menu": 162,
+      "label": "415Vac System - MSP",
+      "type": "415V"
+    },
+    {
+      "menu": 163,
+      "label": "415Vac System - SUO",
+      "type": "415V"
+    },
+    {
+      "menu": 311,
+      "label": "Layout-JUR2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 312,
+      "label": "Layout-JUR1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 313,
+      "label": "Layout-JUR1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 17,
+      "label": "SUO-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 85,
+      "label": "SUO-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 456,
+      "label": "SUO-22KV",
+      "type": "22KV"
+    }
+  ],
+  "CLE": [
+    {
+      "menu": 56,
+      "label": "22kV System - CLE",
+      "type": "22kV"
+    },
+    {
+      "menu": 165,
+      "label": "415Vac System - CLE",
+      "type": "415V"
+    },
+    {
+      "menu": 314,
+      "label": "Layout-UPD2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 315,
+      "label": "Layout-UPD1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 316,
+      "label": "Layout-CLE2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 317,
+      "label": "Layout-CLE1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 57,
+      "label": "CLE-22KV",
+      "type": "22KV"
+    }
+  ],
+  "CWO": [
+    {
+      "menu": 57,
+      "label": "22kV System - CWO",
+      "type": "22kV"
+    },
+    {
+      "menu": 166,
+      "label": "415Vac System - CWO",
+      "type": "415V"
+    },
+    {
+      "menu": 316,
+      "label": "Layout-CLE2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 317,
+      "label": "Layout-CLE1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 318,
+      "label": "Layout-CWO2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 319,
+      "label": "Layout-CWO1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 58,
+      "label": "CWO-22KV",
+      "type": "22KV"
+    }
+  ],
+  "DVR": [
+    {
+      "menu": 58,
+      "label": "22kV System - DVR",
+      "type": "22kV"
+    },
+    {
+      "menu": 166,
+      "label": "415Vac System - CWO",
+      "type": "415V"
+    },
+    {
+      "menu": 167,
+      "label": "415Vac System - DVR",
+      "type": "415V"
+    },
+    {
+      "menu": 168,
+      "label": "415Vac System - DVR",
+      "type": "415V"
+    },
+    {
+      "menu": 318,
+      "label": "Layout-CWO2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 319,
+      "label": "Layout-CWO1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 320,
+      "label": "Layout-DVR2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 321,
+      "label": "Layout-DVR1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 57,
+      "label": "DVR-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 59,
+      "label": "DVR-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 169,
+      "label": "DVR-22KV",
+      "type": "22KV"
+    }
+  ],
+  "BNV": [
+    {
+      "menu": 59,
+      "label": "22kV System - BNV",
+      "type": "22kV"
+    },
+    {
+      "menu": 320,
+      "label": "Layout-DVR2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 321,
+      "label": "Layout-DVR1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 322,
+      "label": "Layout-BNV2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 323,
+      "label": "Layout-BNV1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 58,
+      "label": "BNV-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 60,
+      "label": "BNV-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 169,
+      "label": "BNV-415V-1",
+      "type": "415V"
+    },
+    {
+      "menu": 170,
+      "label": "BNV-415V-2",
+      "type": "415V"
+    },
+    {
+      "menu": 456,
+      "label": "BNV-22KV",
+      "type": "22KV"
+    }
+  ],
+  "COM": [
+    {
+      "menu": 60,
+      "label": "22kV System - COM",
+      "type": "22kV"
+    },
+    {
+      "menu": 171,
+      "label": "415Vac System - COM",
+      "type": "415V"
+    },
+    {
+      "menu": 322,
+      "label": "Layout-BNV2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 323,
+      "label": "Layout-BNV1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 324,
+      "label": "Layout-COM2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 325,
+      "label": "Layout-COM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 59,
+      "label": "COM-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 61,
+      "label": "COM-22KV",
+      "type": "22KV"
+    }
+  ],
+  "QUE": [
+    {
+      "menu": 61,
+      "label": "22kV System - QUE",
+      "type": "22kV"
+    },
+    {
+      "menu": 172,
+      "label": "415Vac System - QUE",
+      "type": "415V"
+    },
+    {
+      "menu": 324,
+      "label": "Layout-COM2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 325,
+      "label": "Layout-COM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 326,
+      "label": "Layout-QUE2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 327,
+      "label": "Layout-QUE1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 328,
+      "label": "Layout-QUE1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 60,
+      "label": "QUE-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 62,
+      "label": "QUE-22KV",
+      "type": "22KV"
+    }
+  ],
+  "RDH": [
+    {
+      "menu": 62,
+      "label": "22kV System - RDH",
+      "type": "22kV"
+    },
+    {
+      "menu": 173,
+      "label": "415Vac System - RDH",
+      "type": "415V"
+    },
+    {
+      "menu": 326,
+      "label": "Layout-QUE2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 327,
+      "label": "Layout-QUE1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 328,
+      "label": "Layout-QUE1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 61,
+      "label": "RDH-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 63,
+      "label": "RDH-22KV",
+      "type": "22KV"
+    }
+  ],
+  "DLO": [
+    {
+      "menu": 63,
+      "label": "22kV System - DLO",
+      "type": "22kV"
+    },
+    {
+      "menu": 174,
+      "label": "415Vac System - DLO",
+      "type": "415V"
+    },
+    {
+      "menu": 327,
+      "label": "Layout-QUE1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 328,
+      "label": "Layout-QUE1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 329,
+      "label": "Layout-DLO",
+      "type": "Layout"
+    },
+    {
+      "menu": 62,
+      "label": "DLO-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 64,
+      "label": "DLO-22KV",
+      "type": "22KV"
+    }
+  ],
+  "TIB": [
+    {
+      "menu": 64,
+      "label": "22kV System - TIB",
+      "type": "22kV"
+    },
+    {
+      "menu": 174,
+      "label": "415Vac System - DLO",
+      "type": "415V"
+    },
+    {
+      "menu": 175,
+      "label": "415Vac System - TIB",
+      "type": "415V"
+    },
+    {
+      "menu": 327,
+      "label": "Layout-QUE1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 328,
+      "label": "Layout-QUE1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 329,
+      "label": "Layout-DLO",
+      "type": "Layout"
+    },
+    {
+      "menu": 330,
+      "label": "Layout-TIB",
+      "type": "Layout"
+    },
+    {
+      "menu": 63,
+      "label": "TIB-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 65,
+      "label": "TIB-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 219,
+      "label": "TIB-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 221,
+      "label": "TIB-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 222,
+      "label": "TIB-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 223,
+      "label": "TIB-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 224,
+      "label": "TIB-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 225,
+      "label": "TIB-415V",
+      "type": "415V"
+    }
+  ],
+  "OTP": [
+    {
+      "menu": 65,
+      "label": "22kV System - OTP",
+      "type": "22kV"
+    },
+    {
+      "menu": 176,
+      "label": "415Vac System - OTP",
+      "type": "415V"
+    },
+    {
+      "menu": 177,
+      "label": "415Vac System - OTP",
+      "type": "415V"
+    },
+    {
+      "menu": 328,
+      "label": "Layout-QUE1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 329,
+      "label": "Layout-DLO",
+      "type": "Layout"
+    },
+    {
+      "menu": 330,
+      "label": "Layout-TIB",
+      "type": "Layout"
+    },
+    {
+      "menu": 331,
+      "label": "Layout-OTP",
+      "type": "Layout"
+    },
+    {
+      "menu": 64,
+      "label": "OTP-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 66,
+      "label": "OTP-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 178,
+      "label": "OTP-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 380,
+      "label": "OTP-22KV",
+      "type": "22KV"
+    }
+  ],
+  "TPG": [
+    {
+      "menu": 66,
+      "label": "22kV System - TPG",
+      "type": "22kV"
+    },
+    {
+      "menu": 178,
+      "label": "415Vac System - TPG",
+      "type": "415V"
+    },
+    {
+      "menu": 179,
+      "label": "415Vac System - TPG",
+      "type": "415V"
+    },
+    {
+      "menu": 329,
+      "label": "Layout-DLO",
+      "type": "Layout"
+    },
+    {
+      "menu": 330,
+      "label": "Layout-TIB",
+      "type": "Layout"
+    },
+    {
+      "menu": 331,
+      "label": "Layout-OTP",
+      "type": "Layout"
+    },
+    {
+      "menu": 332,
+      "label": "Layout-TPG",
+      "type": "Layout"
+    },
+    {
+      "menu": 53,
+      "label": "TPG-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 65,
+      "label": "TPG-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 378,
+      "label": "TPG-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 379,
+      "label": "TPG-22KV",
+      "type": "22KV"
+    }
+  ],
+  "BGS": [
+    {
+      "menu": 69,
+      "label": "22kV System - BGS",
+      "type": "22kV"
+    },
+    {
+      "menu": 180,
+      "label": "415Vac System - BGS",
+      "type": "415V"
+    },
+    {
+      "menu": 330,
+      "label": "Layout-TIB",
+      "type": "Layout"
+    },
+    {
+      "menu": 331,
+      "label": "Layout-OTP",
+      "type": "Layout"
+    },
+    {
+      "menu": 332,
+      "label": "Layout-TPG",
+      "type": "Layout"
+    },
+    {
+      "menu": 333,
+      "label": "Layout-BGS2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 334,
+      "label": "Layout-BGS1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 70,
+      "label": "BGS-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 233,
+      "label": "BGS-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 234,
+      "label": "BGS-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 235,
+      "label": "BGS-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 377,
+      "label": "BGS-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 378,
+      "label": "BGS-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 455,
+      "label": "BGS-22KV",
+      "type": "22KV"
+    }
+  ],
+  "LVR": [
+    {
+      "menu": 70,
+      "label": "22kV System - LVR",
+      "type": "22kV"
+    },
+    {
+      "menu": 181,
+      "label": "415Vac System - LVR",
+      "type": "415V"
+    },
+    {
+      "menu": 333,
+      "label": "Layout-BGS2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 334,
+      "label": "Layout-BGS1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 335,
+      "label": "Layout-LVR2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 336,
+      "label": "Layout-LVR1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 71,
+      "label": "LVR-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 235,
+      "label": "LVR-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 236,
+      "label": "LVR-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 237,
+      "label": "LVR-415V",
+      "type": "415V"
+    }
+  ],
+  "KAL": [
+    {
+      "menu": 71,
+      "label": "22kV System - KAL",
+      "type": "22kV"
+    },
+    {
+      "menu": 182,
+      "label": "415Vac System - KAL",
+      "type": "415V"
+    },
+    {
+      "menu": 335,
+      "label": "Layout-LVR2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 336,
+      "label": "Layout-LVR1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 337,
+      "label": "Layout-KAL2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 338,
+      "label": "Layout-KAL1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 70,
+      "label": "KAL-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 72,
+      "label": "KAL-22KV",
+      "type": "22KV"
+    }
+  ],
+  "ALJ": [
+    {
+      "menu": 72,
+      "label": "22kV System - ALJ",
+      "type": "22kV"
+    },
+    {
+      "menu": 183,
+      "label": "415Vac System - ALJ",
+      "type": "415V"
+    },
+    {
+      "menu": 337,
+      "label": "Layout-KAL2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 338,
+      "label": "Layout-KAL1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 339,
+      "label": "Layout-ALJ2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 340,
+      "label": "Layout-ALJ1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 71,
+      "label": "ALJ-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 73,
+      "label": "ALJ-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 454,
+      "label": "ALJ-22KV",
+      "type": "22KV"
+    }
+  ],
+  "PYL": [
+    {
+      "menu": 73,
+      "label": "22kV System - PYL",
+      "type": "22kV"
+    },
+    {
+      "menu": 184,
+      "label": "415Vac System - PYL",
+      "type": "415V"
+    },
+    {
+      "menu": 339,
+      "label": "Layout-ALJ2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 340,
+      "label": "Layout-ALJ1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 341,
+      "label": "Layout-PYL2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 342,
+      "label": "Layout-PYL1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 72,
+      "label": "PYL-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 74,
+      "label": "PYL-22KV",
+      "type": "22KV"
+    }
+  ],
+  "EUN": [
+    {
+      "menu": 74,
+      "label": "22kV System - EUN",
+      "type": "22kV"
+    },
+    {
+      "menu": 185,
+      "label": "415Vac System - EUN",
+      "type": "415V"
+    },
+    {
+      "menu": 341,
+      "label": "Layout-PYL2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 342,
+      "label": "Layout-PYL1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 343,
+      "label": "Layout-EUN2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 344,
+      "label": "Layout-EUN1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 73,
+      "label": "EUN-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 75,
+      "label": "EUN-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 455,
+      "label": "EUN-22KV",
+      "type": "22KV"
+    }
+  ],
+  "KEM": [
+    {
+      "menu": 75,
+      "label": "22kV System - KEM",
+      "type": "22kV"
+    },
+    {
+      "menu": 186,
+      "label": "415Vac System - KEM",
+      "type": "415V"
+    },
+    {
+      "menu": 343,
+      "label": "Layout-EUN2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 344,
+      "label": "Layout-EUN1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 345,
+      "label": "Layout-KEM2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 346,
+      "label": "Layout-KEM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 74,
+      "label": "KEM-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 76,
+      "label": "KEM-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 187,
+      "label": "KEM-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 188,
+      "label": "KEM-415V",
+      "type": "415V"
+    }
+  ],
+  "BDK": [
+    {
+      "menu": 76,
+      "label": "22kV System - BDK",
+      "type": "22kV"
+    },
+    {
+      "menu": 188,
+      "label": "415Vac System - BDK",
+      "type": "415V"
+    },
+    {
+      "menu": 345,
+      "label": "Layout-KEM2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 346,
+      "label": "Layout-KEM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 347,
+      "label": "Layout-BDK2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 348,
+      "label": "Layout-BDK1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 75,
+      "label": "BDK-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 77,
+      "label": "BDK-22KV",
+      "type": "22KV"
+    }
+  ],
+  "TNM": [
+    {
+      "menu": 77,
+      "label": "22kV System - TNM",
+      "type": "22kV"
+    },
+    {
+      "menu": 189,
+      "label": "415Vac System - TNM",
+      "type": "415V"
+    },
+    {
+      "menu": 347,
+      "label": "Layout-BDK2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 348,
+      "label": "Layout-BDK1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 349,
+      "label": "Layout-TNM2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 350,
+      "label": "Layout-TNM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 76,
+      "label": "TNM-22KV",
+      "type": "22KV"
+    }
+  ],
+  "SBO": [
+    {
+      "menu": 78,
+      "label": "22kV System - SBO",
+      "type": "22kV"
+    },
+    {
+      "menu": 190,
+      "label": "415Vac System - SBO",
+      "type": "415V"
+    },
+    {
+      "menu": 349,
+      "label": "Layout-TNM2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 350,
+      "label": "Layout-TNM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 351,
+      "label": "Layout-SBO2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 352,
+      "label": "Layout-SBO1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 77,
+      "label": "SBO-22KV",
+      "type": "22KV"
+    }
+  ],
+  "SIM": [
+    {
+      "menu": 79,
+      "label": "22kV System - SIM",
+      "type": "22kV"
+    },
+    {
+      "menu": 190,
+      "label": "415Vac System - SBO",
+      "type": "415V"
+    },
+    {
+      "menu": 191,
+      "label": "415Vac System - SIM",
+      "type": "415V"
+    },
+    {
+      "menu": 353,
+      "label": "Layout-CHD2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 354,
+      "label": "Layout-CHD1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 355,
+      "label": "Layout-SIM2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 356,
+      "label": "Layout-SIM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 80,
+      "label": "SIM-22KV",
+      "type": "22KV"
+    }
+  ],
+  "TAM": [
+    {
+      "menu": 80,
+      "label": "22kV System - TAM",
+      "type": "22kV"
+    },
+    {
+      "menu": 192,
+      "label": "415Vac System - TAM-A",
+      "type": "415V"
+    },
+    {
+      "menu": 193,
+      "label": "415Vac System - TAM-B",
+      "type": "415V"
+    },
+    {
+      "menu": 355,
+      "label": "Layout-SIM2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 356,
+      "label": "Layout-SIM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 357,
+      "label": "Layout-TAM2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 358,
+      "label": "Layout-TAM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 86,
+      "label": "TAM-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 194,
+      "label": "TAM-22KV",
+      "type": "22KV"
+    }
+  ],
+  "PSR": [
+    {
+      "menu": 81,
+      "label": "22kV System - PSR",
+      "type": "22kV"
+    },
+    {
+      "menu": 82,
+      "label": "Layout-PSR1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 194,
+      "label": "415Vac System - PSR",
+      "type": "415V"
+    },
+    {
+      "menu": 357,
+      "label": "Layout-TAM2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 358,
+      "label": "Layout-TAM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 359,
+      "label": "Layout-PSR2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 360,
+      "label": "Layout-PSR1",
+      "type": "Layout1"
+    }
+  ],
+  "XPO": [
+    {
+      "menu": 82,
+      "label": "Layout-PSR1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 195,
+      "label": "415Vac System - XPO",
+      "type": "415V"
+    },
+    {
+      "menu": 359,
+      "label": "Layout-PSR2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 360,
+      "label": "Layout-PSR1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 361,
+      "label": "Layout-XPO2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 362,
+      "label": "Layout-XPO1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 78,
+      "label": "XPO-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 79,
+      "label": "XPO-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 86,
+      "label": "XPO-22KV",
+      "type": "22KV"
+    }
+  ],
+  "CGO": [
+    {
+      "menu": 83,
+      "label": "22kV System - CGO",
+      "type": "22kV"
+    },
+    {
+      "menu": 196,
+      "label": "415Vac System - CGO",
+      "type": "415V"
+    },
+    {
+      "menu": 82,
+      "label": "CGO-22KV",
+      "type": "22KV"
+    }
+  ],
+  "CGA": [
+    {
+      "menu": 84,
+      "label": "22kV System - CGA",
+      "type": "22kV"
+    },
+    {
+      "menu": 197,
+      "label": "415Vac System - CGA",
+      "type": "415V"
+    },
+    {
+      "menu": 198,
+      "label": "415Vac System - CGA",
+      "type": "415V"
+    }
+  ],
+  "UPD": [
+    {
+      "menu": 85,
+      "label": "22kV System - UPD",
+      "type": "22kV"
+    },
+    {
+      "menu": 163,
+      "label": "415Vac System - SUO",
+      "type": "415V"
+    },
+    {
+      "menu": 164,
+      "label": "415Vac System - UPD",
+      "type": "415V"
+    },
+    {
+      "menu": 312,
+      "label": "Layout-JUR1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 313,
+      "label": "Layout-JUR1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 314,
+      "label": "Layout-UPD2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 315,
+      "label": "Layout-UPD1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 15,
+      "label": "UPD-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 55,
+      "label": "UPD-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 56,
+      "label": "UPD-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 455,
+      "label": "UPD-22KV",
+      "type": "22KV"
+    }
+  ],
+  "CHD": [
+    {
+      "menu": 86,
+      "label": "22kV System - CHD",
+      "type": "22kV"
+    },
+    {
+      "menu": 199,
+      "label": "415Vac System - CHD",
+      "type": "415V"
+    },
+    {
+      "menu": 351,
+      "label": "Layout-SBO2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 352,
+      "label": "Layout-SBO1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 353,
+      "label": "Layout-CHD2",
+      "type": "Layout2"
+    },
+    {
+      "menu": 354,
+      "label": "Layout-CHD1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 80,
+      "label": "CHD-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 81,
+      "label": "CHD-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 82,
+      "label": "CHD-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 83,
+      "label": "CHD-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 84,
+      "label": "CHD-22KV",
+      "type": "22KV"
+    }
+  ],
+  "SFI": [
+    {
+      "menu": 87,
+      "label": "22kV System - SFI",
+      "type": "22kV"
+    },
+    {
+      "menu": 157,
+      "label": "415Vac System - SFI",
+      "type": "415V"
+    },
+    {
+      "menu": 293,
+      "label": "Layout-SOM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 294,
+      "label": "Layout-SOM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 295,
+      "label": "Layout-SFI",
+      "type": "Layout"
+    },
+    {
+      "menu": 50,
+      "label": "SFI-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 51,
+      "label": "SFI-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 68,
+      "label": "SFI-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 69,
+      "label": "SFI-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 158,
+      "label": "SFI-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 201,
+      "label": "SFI-415V",
+      "type": "415V"
+    },
+    {
+      "menu": 296,
+      "label": "SFI-22KV",
+      "type": "22KV"
+    },
+    {
+      "menu": 454,
+      "label": "SFI-22KV",
+      "type": "22KV"
+    }
+  ],
+  "YRB": [
+    {
+      "menu": 126,
+      "label": "415Vac System - CPO",
+      "type": "415V"
+    },
+    {
+      "menu": 127,
+      "label": "415Vac System - YRB",
+      "type": "415V"
+    },
+    {
+      "menu": 129,
+      "label": "YRB-415V",
+      "type": "415V"
+    }
+  ],
+  "MHQ": [
+    {
+      "menu": 158,
+      "label": "415Vac System - MHQ",
+      "type": "415V"
+    },
+    {
+      "menu": 293,
+      "label": "Layout-SOM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 294,
+      "label": "Layout-SOM1",
+      "type": "Layout1"
+    },
+    {
+      "menu": 295,
+      "label": "Layout-SFI",
+      "type": "Layout"
+    },
+    {
+      "menu": 296,
+      "label": "Layout-MHQ",
+      "type": "Layout"
+    },
+    {
+      "menu": 201,
+      "label": "MHQ-415V",
+      "type": "415V"
+    }
+  ]
+}
